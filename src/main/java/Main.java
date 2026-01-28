@@ -1,9 +1,7 @@
 public class Main {
     public static void main(String[] args) {
-        Student student = new Student("Татьяна", 4, 5);
-        student.addGrade(3);
-        System.out.println(student);
-
-
+        Point3D p = new Point3D(1, 2, 3);
+        System.out.println(p);
+        System.out.println("Координаты: x=" + p.x + ", y=" + p.y + ", z=" + p.z);
     }
 }
