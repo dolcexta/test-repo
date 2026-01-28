@@ -1,7 +1,14 @@
 public class Main {
     public static void main(String[] args) {
-        Point3D p = new Point3D(1, 2, 3);
-        System.out.println(p);
-        System.out.println("Координаты: x=" + p.x + ", y=" + p.y + ", z=" + p.z);
+        // Треугольник (3 вершины без дублирования первой точки)
+        ClosedPolyLine triangle = new ClosedPolyLine(
+                new Point(0, 0),
+                new Point(1, 2),
+                new Point(4, 1),
+                new Point(5, -1)
+
+        );
+        System.out.println(triangle.length());
+
     }
 }
