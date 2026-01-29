@@ -1,16 +1,24 @@
-class PolyLine {
-    Point[] points;
+class PolyLine implements Measurable {
+    protected Point[] points; // protected для доступа в наследнике
+
     public PolyLine(Point... points) {
         this.points = points;
     }
 
-    public double length() {
+    @Override
+    public double getLength() {
+        if (points.length < 2) return 0.0;
         double sum = 0;
         for (int i = 0; i < points.length - 1; i++) {
-            double len1 = points[i].x - points[i + 1].x;
-            double len2 = points[i].y - points[i + 1].y;
-            sum += Math.sqrt(len1 * len1 + len2 * len2);
+            double dx = points[i + 1].x - points[i].x;
+            double dy = points[i + 1].y - points[i].y;
+            sum += Math.sqrt(dx * dx + dy * dy);
         }
         return sum;
+    }
+
+    @Override
+    public String toString() {
+        return "Ломаная" + java.util.Arrays.toString(points);
     }
 }
