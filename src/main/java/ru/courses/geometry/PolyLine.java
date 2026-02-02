@@ -1,3 +1,5 @@
+package ru.courses.geometry;
+
 class PolyLine implements Measurable {
     protected Point[] points; // protected для доступа в наследнике
 

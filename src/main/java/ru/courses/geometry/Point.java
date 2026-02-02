@@ -1,3 +1,5 @@
+package ru.courses.geometry;
+
 class Point {
     double x, y;
 

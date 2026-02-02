@@ -1,3 +1,5 @@
+package ru.courses.geometry;
+
 class MeasurableDemo {
     // Метод для вывода длин
     public static void printLengths(Measurable... objects) {
